@@ -1,1 +1,1 @@
-[qq](https://www.qq.com) - @22222
+[qq](https://www.qq.com)
