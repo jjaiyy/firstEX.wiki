@@ -1,6 +1,1 @@
-Welcome to the firstEX wiki! bro
-
-
-
-
-
+Welcome to the firstEX wiki!
