@@ -1,4 +1,4 @@
-Welcome to the firstEX wiki!
+Welcome to the firstEX wiki! bro
 
 
 
